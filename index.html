@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GoodBuild app</title>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-background: #ffffff;
+        --color-foreground: #0f172a;
+        --color-muted: #f1f5f9;
+        --color-muted-foreground: #64748b;
+        --color-card: #ffffff;
+        --color-border: #e2e8f0;
+        --color-ring: #592e81;
+        --color-primary: #0f172a;
+        --color-primary-foreground: #ffffff;
+        --color-accent: #592e81;
+        --color-accent-foreground: #ffffff;
+        --color-success: #059669;
+        --color-warning: #d97706;
+        --color-danger: #dc2626;
+        --radius-lg: 0.75rem;
+        --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+        --font-display: Inter, ui-sans-serif, system-ui, sans-serif;
+      }
+      @layer base {
+        body {
+          @apply bg-muted text-foreground;
+        }
+      }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.4/dist/index.global.js" integrity="sha384-LhJn7QKq7hHz9EqN//RkaYS9p1ZU3MqAxjeV0JI95iQ5Gol1uz/cQQ+pesz0xum7" crossorigin="anonymous"></script>
+  </head>
+  <body class="bg-muted text-foreground antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
